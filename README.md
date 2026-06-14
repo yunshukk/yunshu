@@ -1,4 +1,4 @@
-# yunshuHi, I'm Yunshu
+Hi, I'm Yunshu
 我正在做 AI + 求职 / 教育科技 方向的产品项目，关注如何用 AI 帮助用户完成更真实、可执行、可持续的成长过程。
 Featured Project
 Growth AI Studio
