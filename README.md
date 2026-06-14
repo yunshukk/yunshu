@@ -19,7 +19,7 @@ Growth AI Studio 不是单纯的 AI 问答工具，而是一个帮助大学生�
 演示账号：demo
 演示密码：demo2026
 源码地址
-GitHub 仓库：https://github.com/delphineeee/growth
+GitHub 仓库：https://github.com/yunshukk/growth
 What I'm Interested In
 AI Product
 AI + Education
